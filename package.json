@@ -1,0 +1,12 @@
+{
+  "name": "azure-request-monitor-demo",
+  "version": "1.0.0",
+  "description": "Simple Node.js application for Azure request monitoring",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

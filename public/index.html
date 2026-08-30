@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Azure Request Monitor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Azure Request Monitoring Demo</h1>
+
+        <p>
+            This website sends requests to a Node.js server hosted on Azure.
+        </p>
+
+        <div class="status-box">
+            <h2>Server Status</h2>
+            <p id="status">Ready</p>
+        </div>
+
+        <button id="sendRequestBtn">
+            Send Request
+        </button>
+
+        <div class="response-box">
+            <h2>Server Response</h2>
+            <p id="responseMessage">
+                No request sent yet.
+            </p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
